@@ -167,3 +167,8 @@
     - **Faster Opening Until Kathmandu (Frames 0–210, 7s)**: Sped up from 15s to 7s (`Outside Earth -> Full Globe -> Nepal -> Kathmandu / Shiva Chowk, Narayantar`).
     - **Exact Reference Viewpoint Shot & 360° Panorama**: Landed directly on the user's reference Viewpoint framing (`lat=28.044°, lon=85.719°, alt=4,281 m, pan=27.997°, tilt=91.072°`), lingered on the white peaks, and revolved 360° (`1° -> 359°`) from that Viewpoint (`4,281 m -> 4,420 m`, `tilt 91.07° -> 88.57°` with gentle lake dip around 180°).
 - **Status**: Verified.
+
+## Stage: Speed Up Kathmandu Hover
+- **Date/Time**: 2026-11-30 20:47:12 +05:45
+- **Changes**: Tightened the Kathmandu (`Shiva Chowk, Narayantar`) hover from 6.4s (`Frames 210–401`) down to **2.5s (`Frames 210–285`)** in `PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp` and `single_continuous_2min_timeline.csv`, keeping total duration `4,500` frames (`2:30 @ 30fps`). Updated `PANCH_POKHARI_DOCUMENTARY_ASSETS.zip`.
+- **Status**: Verified.
