@@ -95,3 +95,10 @@
   - **Bus Route Pacing**: Expanded Kathmandu -> Bhotang road transit to 25 seconds (Frames `450–1200`) at `3,500m–7,500m` clearance for smooth, relaxed speed.
   - **Ending Horizon**: Lowered Panch Pokhari orbit & pull-back to `260m–550m` above lake level (`4,314m–4,604m` ASL) with `76°–80°` tilt so the white Himalayan peaks tower behind the lakes from a ground-level perspective.
 - **Status**: Verified (`112` keyframes, `3,600` frames).
+
+## Stage: Highlighted Checkpoints & Separate Bus/Trek Colors in Master KML + Synced ESP
+- **Date/Time**: 2026-11-30 18:45:05 +05:45
+- **Changes**:
+  - Updated `panch_pokhari_full_route_with_checkpoints.kml`: Styled Bus/Road route in Bright Golden-Yellow (`#ff00d7ff`, width 5), Trekking route in Vibrant Red-Orange/Crimson (`#ff0033ff` / `#ff0000ee`, width 6), Viewpoint Extension in Electric Cyan (`#ffffff00`), and added `04_Highlighted_Main_Checkpoints` (15 placemarks from Shiva Chowk Narayantar, Sankhu, Jaharsingh Pauwa, Melamchi, Tipeni, Bhotang, Chhimti, Deurali, Tuppi Danda/Tangu Kharka, Rato Mato, Chokar Danda, Noshyampati, Laurebina Pass, Panch Pokhari Lakes, Viewpoint) plus `05_Country_and_Region_Labels`.
+  - Synced `PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp` (114 keyframes, 3,600 frames @ 30fps) to start at Full Globe (24M m) -> India & Nepal -> Shiva Chowk Narayantar -> 25s slow bus route -> 419-pt trek -> earlier Panch Pokhari orbit & crane pull-back (without low-angle mountain revolve).
+- **Status**: Verified.
