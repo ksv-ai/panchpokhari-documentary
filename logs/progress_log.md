@@ -140,3 +140,12 @@
 - **Date/Time**: 2026-11-30 19:22:05 +05:45
 - **Changes**: Updated the first 4 keyframes (Frames `0`, `90`, `210`, `330`) in `PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp` and `single_continuous_2min_timeline.csv` so the entire space-to-ground zoom stays centered directly on **Nepal / Kathmandu (`27.720438°, 85.379426°`)** instead of pointing at India. Updated `PANCH_POKHARI_DOCUMENTARY_ASSETS.zip`.
 - **Status**: Verified.
+
+## Stage: Eye-Level Viewpoint Peaks Reveal Followed by 360° Eye-Level Orbit
+- **Date/Time**: 2026-11-30 19:23:55 +05:45
+- **Changes**:
+  - Updated `PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp` (160 keyframes, 3,600 frames @ 30fps) finale (`Frames 2640–3600`):
+    - **2,640 – 2,850 (7s)**: Glide over Panch Pokhari lakes up to the `4,245 m` Viewpoint (`tilt 83.0°, 160m AGL`).
+    - **2,850 – 3,030 (6s)**: Linger at **eye-level (`4,385 m` ASL, `tilt 85.5°`, `hdg 22° -> 1°`)** framing the white Himalayan peaks (Dorje Lakpa & Loenpo Gang) from the Viewpoint.
+    - **3,030 – 3,600 (19s)**: Full **360° orbit (`1° -> 359°`) from that eye-level Viewpoint** (`tilt 85.5° -> 78.0°`, `alt 4,385 m -> 4,695 m`) with gentle zoom-out.
+- **Status**: Verified.
