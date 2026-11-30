@@ -10,11 +10,19 @@
   </Style>
   <Style id="cpIcon">
     <IconStyle><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon></IconStyle>
-    <LabelStyle><scale>1.0</scale><color>ffffffff</color></LabelStyle>
+    <LabelStyle><scale>1.4</scale><color>ffffffff</color></LabelStyle>
   </Style>
   <Style id="peakIcon">
     <IconStyle><scale>1.25</scale><Icon><href>http://maps.google.com/mapfiles/kml/shapes/triangle.png</href></Icon></IconStyle>
-    <LabelStyle><scale>1.1</scale><color>ffffffaa</color></LabelStyle>
+    <LabelStyle><scale>1.5</scale><color>ff00ffff</color></LabelStyle>
+  </Style>
+  <Style id="regionLabel">
+    <IconStyle><scale>0.0</scale></IconStyle>
+    <LabelStyle><scale>1.8</scale><color>ffffffff</color></LabelStyle>
+  </Style>
+  <Style id="countryLabel">
+    <IconStyle><scale>0.0</scale></IconStyle>
+    <LabelStyle><scale>2.2</scale><color>ff00ffff</color></LabelStyle>
   </Style>
   <Folder>
     <name>1. Bus / Road Route (Kathmandu to Bhotang)</name>
@@ -188,6 +196,29 @@
         <altitudeMode>clampToGround</altitudeMode>
         <coordinates>85.5194,28.2558,0</coordinates>
       </Point>
+    </Placemark>
+  </Folder>
+  <Folder>
+    <name>5. Country, Region &amp; Landmark Labels (Renders in Video)</name>
+    <Placemark>
+      <name>NEPAL</name>
+      <styleUrl>#countryLabel</styleUrl>
+      <Point><altitudeMode>clampToGround</altitudeMode><coordinates>84.124000,28.394900,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>INDIA</name>
+      <styleUrl>#countryLabel</styleUrl>
+      <Point><altitudeMode>clampToGround</altitudeMode><coordinates>82.500000,23.500000,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>SINDHUPALCHOK</name>
+      <styleUrl>#regionLabel</styleUrl>
+      <Point><altitudeMode>clampToGround</altitudeMode><coordinates>85.700000,27.850000,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>LANGTANG NATIONAL PARK</name>
+      <styleUrl>#regionLabel</styleUrl>
+      <Point><altitudeMode>clampToGround</altitudeMode><coordinates>85.550000,28.150000,0</coordinates></Point>
     </Placemark>
   </Folder>
 </Document>

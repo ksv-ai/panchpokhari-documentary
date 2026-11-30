@@ -76,3 +76,9 @@
 - **Date/Time**: 2026-11-30 18:17:45 +05:45
 - **Changes**: Updated `PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp` (99 keyframes, 3,600 frames @ 30fps) with higher horizon tilts (76°–83°) and panoramic mountain-peak revolves at Deurali Ridge, Tangu Kharka / Tupi Danda, Noshyampati Ridge, and Panch Pokhari Viewpoint to showcase Dorje Lakpa (6,966m), Loenpo Gang (6,979m), Phurbi Chyachu (6,637m), and Langtang Lirung (7,227m). Added Folder 4 (Himalayan White Peaks) and Panch Pokhari Viewpoint to `PANCH_POKHARI_ALL_IN_ONE_BUS_AND_TREK.kml`.
 - **Status**: Verified.
+
+## Stage: KML Video-Renderable Country, Region & Landmark Labels
+- **Date/Time**: 2026-11-30 18:19:00 +05:45
+- **Reason**: Google Earth Studio's built-in Map Styles (default borders/place names) are strictly viewport navigation aids and are not rendered into exported videos. Only KML overlays render into the final video.
+- **Changes**: Added Folder 5 (NEPAL, INDIA, SINDHUPALCHOK, LANGTANG NATIONAL PARK) with high-contrast large LabelStyle (scale 1.8–2.2) and boosted checkpoint/peak label scales (1.4–1.5) in `PANCH_POKHARI_ALL_IN_ONE_BUS_AND_TREK.kml` and updated `PANCH_POKHARI_DOCUMENTARY_ASSETS.zip`.
+- **Status**: Verified.
