@@ -118,3 +118,11 @@
     - **Chhimti Showcase (Frames 1140–1500, 12s)**: Extended hover and cosine-eased descent at Chhimti trek start (`1,800 m`).
     - **Faster & Smooth Ending (Frames 3120–3600, 16s)**: Replaced the slow 30s sparse ending with a 16s cosine-eased curve sampled every 15 frames (32 dense points) gliding smoothly to the eye-level Himalayan peaks finale (`27.989°, 85.686°, 4,810 m, tilt 88.5°, pan 25.5°`).
 - **Status**: Verified.
+
+## Stage: Faster Chhimti Transition & Extended Viewpoint Mountain Ease-Out
+- **Date/Time**: 2026-11-30 19:10:30 +05:45
+- **Changes**:
+  - Updated `PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp` (152 keyframes, 3,600 frames @ 30fps):
+    - **Chhimti Transition (Frames 1140–1320, 6s)**: Sped up from 12s to 6s with smooth cosine ease-in-out.
+    - **Extended Panch Pokhari & Viewpoint Finale (Frames 2760–3600, 28s)**: Removed the large backward zoom-out; instead stays right over Panch Pokhari Sacred Lakes (10s), climbs smoothly to the `4,245m` Viewpoint (7s), and performs a cubic ease-out eye-level pan (`tilt 88.2°, heading 22.0°`, `4,460m` ASL) directly across the white peaks of Dorje Lakpa & Loenpo Gang (11s).
+- **Status**: Verified.
