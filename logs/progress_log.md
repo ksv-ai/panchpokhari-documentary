@@ -109,3 +109,12 @@
   - Updated `panch_pokhari_full_route_with_checkpoints.kml`: Aligned the cyan viewpoint path and `Panch Pokhari Viewpoint (4,245m)` marker to the actual ridge summit `(85.718400, 28.045700, 4245.0m)` verified via Copernicus DEM.
   - Updated `PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp` (96 keyframes, 3,600 frames @ 30fps): Started outside Earth in deep space (`45,000,000 m`) -> full globe (`20,000,000 m`) -> India & Nepal -> Kathmandu -> 25s bus route -> 419-pt trail -> Lakes & Viewpoint -> Eye-level Himalayan peaks finale (`lat=27.989°, lon=85.686°, alt=4,810m, pan=25.5°, tilt=88.5°`) matching the user's reference framing.
 - **Status**: Verified.
+
+## Stage: Chhimti Linger, Faster Smooth Ending & KML Label Cleanup
+- **Date/Time**: 2026-11-30 19:01:45 +05:45
+- **Changes**:
+  - Updated `panch_pokhari_full_route_with_checkpoints.kml`: Removed checkpoint labels between Tuppi Danda and Laurebina Pass (Tuppi Danda / Tangu Kharka, Rato Mato, Chokar Danda, Noshyampati, Laurebina Pass) so they don't conflict with Google Earth's built-in map labels.
+  - Updated `PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp` (134 keyframes, 3,600 frames @ 30fps):
+    - **Chhimti Showcase (Frames 1140–1500, 12s)**: Extended hover and cosine-eased descent at Chhimti trek start (`1,800 m`).
+    - **Faster & Smooth Ending (Frames 3120–3600, 16s)**: Replaced the slow 30s sparse ending with a 16s cosine-eased curve sampled every 15 frames (32 dense points) gliding smoothly to the eye-level Himalayan peaks finale (`27.989°, 85.686°, 4,810 m, tilt 88.5°, pan 25.5°`).
+- **Status**: Verified.

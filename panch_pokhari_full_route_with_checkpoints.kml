@@ -293,51 +293,6 @@
         </Point>
       </Placemark>
       <Placemark>
-        <name>Tuppi Danda / Tangu Kharka (2,320m)</name>
-        <description>Rhododendron forest camp &amp; pasture ridge.</description>
-        <styleUrl>#trekPointStyle</styleUrl>
-        <Point>
-          <altitudeMode>clampToGround</altitudeMode>
-          <coordinates>85.687400,27.986900,2320.0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Rato Mato Ridge (2,950m)</name>
-        <description>Red-earth ridge before the contour traverse.</description>
-        <styleUrl>#trekPointStyle</styleUrl>
-        <Point>
-          <altitudeMode>clampToGround</altitudeMode>
-          <coordinates>85.706790,27.993420,2950.0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Chokar Danda (3,100m)</name>
-        <description>Steep alpine climb starting point.</description>
-        <styleUrl>#trekPointStyle</styleUrl>
-        <Point>
-          <altitudeMode>clampToGround</altitudeMode>
-          <coordinates>85.713948,27.992813,3100.0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Noshyampati (3,661m)</name>
-        <description>High-altitude pilgrim rest shelters along the rocky spine.</description>
-        <styleUrl>#trekPointStyle</styleUrl>
-        <Point>
-          <altitudeMode>clampToGround</altitudeMode>
-          <coordinates>85.720860,28.004920,3661.0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Laurebina Pass (3,950m)</name>
-        <description>High mountain pass approaching the sacred lakes.</description>
-        <styleUrl>#trekPointStyle</styleUrl>
-        <Point>
-          <altitudeMode>clampToGround</altitudeMode>
-          <coordinates>85.727100,28.023740,3950.0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
         <name>Panch Pokhari Sacred Lakes (4,060m)</name>
         <description>Five sacred glacial tarns and Shiva temple at 4,060m.</description>
         <styleUrl>#destinationStyle</styleUrl>
