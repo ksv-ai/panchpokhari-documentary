@@ -159,3 +159,11 @@
     - **Zoomed-Out Trekking Route (Frames 1,560–3,120, 52s)**: Raised trail clearance to `1,150 m -> 650 m` AGL (`65° -> 69°` tilt) for wider valley/ridge visibility.
     - **Slower 360° Viewpoint Orbit & Full Peak Tops (Frames 3,510–4,500, 33s)**: Slowed 360° orbit to 33s (`1° -> 359°`) while zooming out (`340 m -> 1,150 m` AGL, `5,395 m` ASL, `82° -> 72°` tilt) so the tops of all Himalayan peaks are clearly visible.
 - **Status**: Verified.
+
+## Stage: Exact Reference Viewpoint Shot + Faster Opening Until Kathmandu
+- **Date/Time**: 2026-11-30 20:46:10 +05:45
+- **Changes**:
+  - Updated `PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp` (194 keyframes, 4,500 frames @ 30fps):
+    - **Faster Opening Until Kathmandu (Frames 0–210, 7s)**: Sped up from 15s to 7s (`Outside Earth -> Full Globe -> Nepal -> Kathmandu / Shiva Chowk, Narayantar`).
+    - **Exact Reference Viewpoint Shot & 360° Panorama**: Landed directly on the user's reference Viewpoint framing (`lat=28.044°, lon=85.719°, alt=4,281 m, pan=27.997°, tilt=91.072°`), lingered on the white peaks, and revolved 360° (`1° -> 359°`) from that Viewpoint (`4,281 m -> 4,420 m`, `tilt 91.07° -> 88.57°` with gentle lake dip around 180°).
+- **Status**: Verified.
