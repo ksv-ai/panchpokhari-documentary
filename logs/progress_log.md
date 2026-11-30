@@ -201,3 +201,12 @@
 - **Date/Time**: 2026-11-30 21:03:45 +05:45
 - **Changes**: Updated opening (`Frames 0–240`, 8.0s) in `PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp` (`239` keyframes, `4,500` frames = `2:30 @ 30fps`) using 41 dense keyframes sampled every 6 frames (0.2s) along a logarithmic + cosine-eased curve from `45,000,000 m` down to Kathmandu (`9,845 m`), eliminating linear keyframe kinks while speeding up the opening to Kathmandu. Updated `single_continuous_2min_timeline.csv` and `PANCH_POKHARI_DOCUMENTARY_ASSETS.zip`.
 - **Status**: Verified.
+
+## Stage: Native GES Logarithmic Opening & Unbroken Auto-Eased 360° Curve
+- **Date/Time**: 2026-11-30 21:12:20 +05:45
+- **Changes**:
+  - Enabled `"logarithmic": true` in `animationModel`, `altitude.value`, and `cameraExport`, and added `"transitionIn": {"type": "auto"}, "transitionOut": {"type": "auto"}` to every keyframe in `PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp` (`127` keyframes, `4,500` frames = `2:30 @ 30fps`).
+  - **Opening (Frames 0–240)**: Replaced 41 intermediate keyframes with a single unbroken native logarithmic curve (`Frame 0 -> Frame 240`).
+  - **Ending 360° Rotation (Frames 3,360–4,500)**: Replaced 76 intermediate keyframes with a single unbroken auto-eased `rotationX` sweep (`Frame 3,360: 1.0° -> Frame 4,500: 359.0°`).
+  - Updated `single_continuous_2min_timeline.csv` and `PANCH_POKHARI_DOCUMENTARY_ASSETS.zip`.
+- **Status**: Verified.
