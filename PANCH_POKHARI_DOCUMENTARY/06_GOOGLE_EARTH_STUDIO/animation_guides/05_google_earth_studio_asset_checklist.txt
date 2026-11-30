@@ -1,0 +1,20 @@
+GOOGLE EARTH STUDIO PRODUCTION CHECKLIST
+==================================================
+Project: PANCH POKHARI — THE JOURNEY TO FIVE SACRED LAKES
+Target: 3840 x 2160 (4K UHD) @ 30 FPS
+
+[X] 01. Shot List Table and Timing Plan (02_google_earth_studio_shot_list.csv)
+[X] 02. Camera Trajectory and Keyframe Parameter Guide (03_google_earth_studio_keyframe_guide.pdf)
+[X] 03. Comprehensive Animation Master Plan (01_google_earth_studio_animation_plan.pdf)
+[X] 04. Overlay Manifest for Earth Studio Import (04_google_earth_studio_overlay_manifest.csv)
+[X] 05. Draped 3D Route KML Files (03_panch_pokhari_full_route.kml, 07_trekking_route_only.kml)
+[X] 06. Checkpoint KML Markers (panch_pokhari_checkpoints.kml)
+[X] 07. Elevation HUD Graph Data (01_panch_pokhari_elevation_profile.csv)
+
+Google Earth Studio Import Protocol:
+1. Open Google Earth Studio (earth.google.com/studio).
+2. Create New Project: 3840x2160, 30 fps, duration matching shot list.
+3. In File -> Import -> KML, import the listed KML overlay for the shot.
+4. Input Camera Position, Target, Heading, and Tilt using the keyframe guide table.
+5. Apply 'Ease In / Ease Out' (Bézier smoothing) to all positional transitions.
+6. Render as 32-bit PNG Image Sequence with 3D Camera Export (JSON) for Fusion integration.

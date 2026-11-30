@@ -1,0 +1,22 @@
+DAVINCI RESOLVE FUSION — ROUTE LINE WRITE-ON SETUP
+=========================================================
+Project: PANCH POKHARI — THE JOURNEY TO FIVE SACRED LAKES
+
+Assets:
+- Vector Overlay: 07_ANIMATED_ROUTE/svg/panch_pokhari_route_vector.svg
+- 4K Transparent PNG: 07_ANIMATED_ROUTE/png/panch_pokhari_route_overlay_4k.png
+- Timeline Duration: 60 - 90 seconds (1800 - 2700 frames @ 30fps)
+
+Node Pipeline in Fusion:
+[MediaIn1 (Background Topo / Satellite Map)]
+     |
+[MediaIn2 (panch_pokhari_route_overlay_4k.png)] -> [Paint / Mask Node] -> [Glow Node] -> [Merge1] -> [MediaOut1]
+                                                          ^
+                                                [Keyframed Stroke Length (0.0 -> 1.0)]
+
+Keyframing Instructions:
+1. In the Paint / Mask node, select the Polyline Stroke tool.
+2. In the Inspector, right-click 'Write On End' -> Set Keyframe at Frame 0 (Value = 0.0).
+3. Move playhead to Frame 1800 (or end of trekking sequence) -> Set Keyframe (Value = 1.0).
+4. Open Spline Editor (F7): Select the Write On curve and press 'S' to smooth into an organic camera-matching acceleration.
+5. Link a secondary Transform node representing the GPS Position Dot with coordinates tracked along the vector curve.

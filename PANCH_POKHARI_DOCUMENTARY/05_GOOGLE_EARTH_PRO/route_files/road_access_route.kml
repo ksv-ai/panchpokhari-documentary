@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>Kathmandu - Bhotang Road Access Route</name>
+  <Placemark><name>Road Transit Corridor</name><LineString><tessellate>1</tessellate><coordinates>85.3240,27.7172,1400 85.4633,27.7314,1450 85.5819,27.8308,870 85.6025,27.8920,1200 85.656662,27.979527,1852</coordinates></LineString></Placemark>
+</Document>
+</kml>

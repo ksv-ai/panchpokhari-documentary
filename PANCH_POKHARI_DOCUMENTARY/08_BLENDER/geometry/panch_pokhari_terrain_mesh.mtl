@@ -1,0 +1,3 @@
+newmtl TerrainMaterial
+Kd 0.8 0.8 0.8
+map_Kd ../textures/panch_pokhari_terrain_texture.tif

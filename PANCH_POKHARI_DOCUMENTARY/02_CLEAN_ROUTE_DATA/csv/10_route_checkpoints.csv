@@ -1,0 +1,12 @@
+checkpoint_name,longitude,latitude,elevation_m,distance_from_start_km,type,description
+Kathmandu (Start Hub),85.324,27.7172,1400.0,0.0,Road Hub,Capital city and expedition staging point.
+Sankhu,85.4633,27.7314,1450.0,16.5,Road Village,Historic ancient valley gateway.
+Melamchi Pul Bazaar,85.5819,27.8308,870.0,43.0,Road Town,Confluence of Indrawati and Melamchi rivers.
+Tipeni,85.6025,27.892,1200.0,56.0,Road Settlement,River valley checkpoint.
+Bhotang Trailhead,85.656662,27.979527,1852.0,72.0,Trek Trailhead,End of jeep road; official start of walking trail.
+Deurali Ridge,85.67139,27.98581,2210.0,74.1,Trek Rest Stop,First ridge saddle overlooking Melamchi valley.
+Tupi Danda,85.67993,27.98613,2320.0,77.8,Trek Camp,Dense rhododendron forest resting hub and tea stall.
+Traverse Ridge (Contour),85.70679,27.99342,2980.0,81.5,Trek Waypoint,High cliff traverse before ascending the upper ridge.
+Noshyampati,85.72837,28.00943,3680.0,84.2,High Alpine Camp,Historic pilgrim rest shelters along the open rocky spine.
+Laurebina Pass Viewpoint,85.71961,28.03195,3920.0,87.1,Pass Viewpoint,Panoramic vantage offering vistas of Jugal Himal.
+Panch Pokhari Sacred Lakes,85.71341,28.0427,4054.0,88.5,Sacred Lake Destination,Cluster of five sacred glacial lakes at the base of Jugal Himal.

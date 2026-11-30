@@ -1,0 +1,12 @@
+name,latitude,longitude,elevation_m,distance_from_start_km,distance_to_next_km,route_section,description,verification_status,data_source
+Kathmandu (Staging Hub),27.7172,85.324,1400.0,0.0,16.5,Road Access Stage 1,"National capital, expedition equipment check and staging base.",Verified Reference,Survey of Nepal / OpenStreetMap
+Sankhu Ancient Gate,27.7314,85.4633,1450.0,16.5,26.5,Road Access Stage 1,Historic eastern Kathmandu valley road terminus and pass gateway.,Verified Reference,OpenStreetMap
+Melamchi Pul Bazaar,27.8308,85.5819,870.0,43.0,13.0,Road Access Stage 2,Commercial hub at the confluence of Melamchi and Indrawati rivers.,Verified Reference,OpenStreetMap / Nepal Tourism
+Tipeni River Crossing,27.892,85.6025,1200.0,56.0,16.0,Road Access Stage 3,Local vehicle halt before climbing into the upper Tamang villages.,Verified Reference,OpenStreetMap
+Bhotang Trailhead,27.979527,85.656662,1852.0,72.0,2.1,Trek Stage 1,End of dirt road. Official pedestrian trailhead starting the foot journey.,Verified in GPS Track,GPS Trackpoint 0 & Copernicus DEM
+Deurali Ridge Saddle,27.98581,85.67139,2210.0,74.1,3.7,Trek Stage 1,Scenic saddle with chortens overlooking the Melamchi valley basin.,Verified in GPS Track,GPS Trackpoint 78 & Copernicus DEM
+Tupi Danda Resting Camp,27.98613,85.67993,2320.0,77.8,3.7,Trek Stage 2,Rhododendron forest lodge and camping plateau.,Verified in GPS Track,GPS Trackpoint 104 & Copernicus DEM
+Contour Traverse Point,27.99342,85.70679,2980.0,81.5,2.7,Trek Stage 2,Sub-alpine rocky cliff crossing transitioning from forest to open ridge.,Verified in GPS Track,GPS Trackpoint 213 & Copernicus DEM
+Noshyampati Ridge Camp,28.00943,85.72837,3680.0,84.2,2.9,Trek Stage 3,High altitude windswept rest houses (dharmasalas) along exposed knife-edge spine.,Verified in GPS Track,GPS Trackpoint 314 & Copernicus DEM
+Laurebina Pass & Viewpoint,28.03195,85.71961,3920.0,87.1,1.4,Trek Stage 3,"Crest offering majestic views of Dorje Lakpa (6,966m) and Phurbi Chyachu.",Verified in GPS Track,GPS Trackpoint 380 & Copernicus DEM
+Panch Pokhari Sacred Lakes,28.0427,85.71341,4054.0,88.5,0.0,Final Destination,"Cluster of five sacred glacial lakes and Shiva temple at 4,054m.",Verified Destination,GPS Trackpoint 418 & Copernicus DEM

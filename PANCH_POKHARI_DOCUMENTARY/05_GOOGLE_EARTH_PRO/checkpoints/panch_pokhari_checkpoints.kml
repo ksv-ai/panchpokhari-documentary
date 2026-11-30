@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>Panch Pokhari Professional Checkpoints</name>
+  <Placemark>
+    <name>Kathmandu (Staging Hub)</name>
+    <Point><coordinates>85.324,27.7172,1400.0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>Sankhu Ancient Gate</name>
+    <Point><coordinates>85.4633,27.7314,1450.0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>Melamchi Pul Bazaar</name>
+    <Point><coordinates>85.5819,27.8308,870.0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>Tipeni River Crossing</name>
+    <Point><coordinates>85.6025,27.892,1200.0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>Bhotang Trailhead</name>
+    <Point><coordinates>85.656662,27.979527,1852.0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>Deurali Ridge Saddle</name>
+    <Point><coordinates>85.67139,27.98581,2210.0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>Tupi Danda Resting Camp</name>
+    <Point><coordinates>85.67993,27.98613,2320.0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>Contour Traverse Point</name>
+    <Point><coordinates>85.70679,27.99342,2980.0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>Noshyampati Ridge Camp</name>
+    <Point><coordinates>85.72837,28.00943,3680.0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>Laurebina Pass & Viewpoint</name>
+    <Point><coordinates>85.71961,28.03195,3920.0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>Panch Pokhari Sacred Lakes</name>
+    <Point><coordinates>85.71341,28.0427,4054.0</coordinates></Point>
+  </Placemark>
+</Document>
+</kml>

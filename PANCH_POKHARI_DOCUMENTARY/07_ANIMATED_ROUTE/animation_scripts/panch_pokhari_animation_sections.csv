@@ -1,0 +1,6 @@
+section_id,section_name,start_coordinate,end_coordinate,distance_km,elevation_range,key_checkpoints,rec_animation_duration_sec
+SEC_01,Bhotang Trailhead to Deurali,"85.656662, 27.979527","85.671130, 27.985870",2.1,1852m - 2174m,Bhotang Trailhead -> Deurali Ridge,8.0
+SEC_02,Deurali to Tupi Danda Camp,"85.671130, 27.985870","85.679930, 27.986130",3.68,2174m - 2370m,Deurali Ridge -> Tupi Danda,10.0
+SEC_03,Tupi Danda to Contour Traverse,"85.679930, 27.986130","85.706790, 27.993420",3.73,2370m - 2858m,Forest Trail -> Rocky Flank Traverse,12.0
+SEC_04,Traverse Step to Noshyampati Ridge,"85.713948, 27.992813","85.728370, 28.009430",2.69,2979m - 3634m,Noshyampati Dharmasala,12.0
+SEC_05,Noshyampati to Laurebina & Panch Pokhari,"85.728370, 28.009430","85.713410, 28.042700",4.28,3634m - 4054m,Laurebina Pass -> Sacred Five Lakes,15.0

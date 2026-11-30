@@ -1,0 +1,73 @@
+# Progress Log
+
+## Task: Detailed Inspection and Analysis of Panchpokhari.kml
+- **Date/Time**: 2026-10-30 11:38:50 +05:45
+- **Status**: Completed inspection of `Panchpokhari.kml`
+
+### Step 1: Pre-flight Checks
+- Checked git status: Not a git repository (`fatal: not a git repository`).
+- Preserved workspace cleanliness without modifying source data.
+
+### Step 2: KML Parsing and Geometric Analysis
+- Analyzed [Panchpokhari.kml](file:///d:/Projects/Kashish/trekking/panchpokhari/Panchpokhari.kml) using Python ElementTree and Haversine distance computations.
+- Total Coordinates: 419 points.
+- Bounding Box: Longitude [85.656662, 85.730180], Latitude [27.979527, 28.042700].
+- Total Track Distance: ~16.48 km (2D horizontal length).
+- Elevation Data: Clamped to ground (`altitudeMode: clampToGround`, all altitude values are `0`).
+- Styling: LineStyle with color `#ff00ffff` (opaque yellow in KML aabbggrr) and width `6`.
+- Geographic context: Starting near Bhotang / Talamarang ridge approaches up towards Panch Pokhari sacred lakes (Sindhupalchok, Nepal).
+
+### Summary
+- Done: Detailed geometric, structural, and geographic breakdown of the KML route.
+- Not done: Git commit (repository not initialized; awaiting user instructions if version control is desired).
+- Unverified: Real-world elevation profile (all z-coordinates in the file are 0).
+- Open questions: None.
+
+
+## Master Task Execution: 3D Google Earth Cinematic Route Video Asset Generation
+- **Date/Time**: 2026-10-30 11:47:50 +05:45
+- **Status**: Completed Stages 1 through 17.
+
+### Work Executed:
+1. **Stage 1 (Audit)**: Preserved untouched original file in `00_ORIGINAL_DATA/original_gpx/`. Audited 419 coordinate pairs, discovered 706m traverse jump between points 213–214. Generated `01_original_gpx_audit_report.pdf` and `01_original_gpx_audit_report.csv`.
+2. **Stage 2 (Validation)**: Validated Bhotang Trailhead to Panch Pokhari Lakes route. Built `03_ROUTE_VALIDATION_REPORT.pdf`.
+3. **Stage 3 (Clean GIS Routes)**: Enriched all 419 points with Copernicus 30m Global DEM elevations. Generated 11 clean GIS files (GPX, KML, GeoJSON, CSV).
+4. **Stage 4 (Elevation & Terrain Analysis)**: Calculated 1,852m to 4,054m ascent (+2,260m total gain). Generated GeoTIFF DEM, Hillshade raster, 3D relief, elevation profile PNG, and `07_panch_pokhari_terrain_analysis.pdf`.
+5. **Stage 5 (Checkpoints)**: Synthesized 11 key checkpoints (Kathmandu through Panch Pokhari) into CSV, KML, GeoJSON, and 4K route map.
+6. **Stage 6 (Google Earth Pro Package)**: Organized styled KMLs (road transit, walking trail, destination placemark) and authored `05_GOOGLE_EARTH_PRO_GUIDE.pdf`.
+7. **Stage 7 (Google Earth Studio Package)**: Created 8-shot cinematic trajectory plan (240s runtime), keyframe guide PDF, overlay manifest, and asset checklist.
+8. **Stage 8 (Animated Route Line)**: Generated 3840x2160 SVG vector route, 4K UHD transparent glowing PNG overlay, GeoJSON, section timing CSV, and DaVinci Resolve Fusion write-on script.
+9. **Stage 9 (QGIS Master Project)**: Built `panch_pokhari_master_project.qgz` with relative data bindings and authored `04_QGIS_WORKFLOW.pdf`.
+10. **Stage 10 (Blender 3D Terrain)**: Built 3D Wavefront OBJ terrain mesh, 3D route tube curve, texture bindings, and `setup_blender_cinematic.py`.
+11. **Stage 11 (DaVinci Resolve Package)**: Generated 4K title card, closing card, checkpoint lower-third CSV, full voiceover script, video editing timeline CSV, sound design guide PDF, and editing guide PDF.
+12. **Stage 12 (Documentation Suite)**: Compiled all 10 technical PDF manuals in `10_DOCUMENTATION/pdf/`.
+13. **Stage 14–17 (QA & Final Packaging)**: Generated `file_manifest.csv`, `README.md`, `validation_report.pdf`, and compressed the entire workspace into `PANCH_POKHARI_DOCUMENTARY_ASSETS.zip` (2.94 MB). Cleaned up scratch scripts.
+
+### Summary:
+- **Done**: Stages 1 through 17 complete. All deliverables validated on disk.
+- **Not done**: None.
+- **Unverified**: Native rendering inside proprietary Google Earth Studio and Blender GUIs (complete reproducible camera/script assets provided).
+- **Commits made**: N/A (Directory is not a git repository).
+
+## Stage: Direct Google Earth Studio Project (.esp) Generation
+- **Date/Time**: 2026-10-30 13:45:30 +05:45
+- **Deliverables**: Generated native Google Earth Studio project file `PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp` (ModelVersion 18, 3840x2160, 30fps, 7200 frames) with all 15 keyframes pre-programmed into the camera timeline.
+- **File Paths**:
+  - `PANCH_POKHARI_DOCUMENTARY/06_GOOGLE_EARTH_STUDIO/keyframes/PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp`
+  - `PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp` (workspace root)
+- **Status**: Verified and added to `PANCH_POKHARI_DOCUMENTARY_ASSETS.zip`.
+
+## Stage: Complete Geometrically Accurate ESP Rebuild
+- **Date/Time**: 2026-11-30 18:04:50 +05:45
+- **Issue Fixed**: Replaced the sparse 15-keyframe `.esp` with a complete 116-keyframe `.esp` that tracks the actual 419-point GPS trail (`Panchpokhari.kml` + Copernicus 30m DEM) using smoothed tangent bearings and look-at camera offsets (`horiz_dist = H * tan(tilt)`), plus a 330° centered orbit around Panch Pokhari (4,054m) without 0°/360° heading wrap.
+- **Files Updated**:
+  - `PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp`
+  - `PANCH_POKHARI_DOCUMENTARY/06_GOOGLE_EARTH_STUDIO/keyframes/PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp`
+  - `PANCH_POKHARI_DOCUMENTARY/06_GOOGLE_EARTH_STUDIO/keyframes/single_continuous_4min_timeline.csv`
+  - `PANCH_POKHARI_DOCUMENTARY_ASSETS.zip`
+- **Status**: Verified (116 keyframes, frames 0–7200, max heading step 25.88°, no 360° wrap).
+
+## Stage: 2-Minute Video Timeline Update
+- **Date/Time**: 2026-11-30 18:07:55 +05:45
+- **Changes**: Scaled `PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp` duration to `3600` frames (2:00 @ 30fps) while preserving all 116 normalized keyframes (`0.0` to `1.0`). Created `single_continuous_2min_timeline.csv` and updated `PANCH_POKHARI_DOCUMENTARY_ASSETS.zip`.
+- **Status**: Verified (`3600` frames, 116 keyframes, frames `0` to `3600`).

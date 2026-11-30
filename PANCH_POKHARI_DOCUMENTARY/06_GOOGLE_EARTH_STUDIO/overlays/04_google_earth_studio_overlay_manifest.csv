@@ -1,0 +1,6 @@
+overlay_file,relative_path,type,associated_shots,color_hex,notes
+03_panch_pokhari_full_route.kml,02_CLEAN_ROUTE_DATA/kml/,LineString,"SHOT 04, SHOT 05",#FF0000,Full trail draped with DEM altitude
+06_road_access_route.kml,02_CLEAN_ROUTE_DATA/kml/,LineString,SHOT 03,#AAAAAA,Road transit from Kathmandu to Bhotang
+07_trekking_route_only.kml,02_CLEAN_ROUTE_DATA/kml/,LineString,"SHOT 04, SHOT 05, SHOT 06",#FF0000,Foot path exclusively
+panch_pokhari_checkpoints.kml,02_CLEAN_ROUTE_DATA/kml/,Point Placemarks,"SHOT 03, SHOT 04, SHOT 05, SHOT 06",#FFFF00,Milestone icons and titles
+panch_pokhari_destination.kml,05_GOOGLE_EARTH_PRO/placemarks/,Point Placemark,"SHOT 07, SHOT 08",#00FFFF,Sacred lakes focal point

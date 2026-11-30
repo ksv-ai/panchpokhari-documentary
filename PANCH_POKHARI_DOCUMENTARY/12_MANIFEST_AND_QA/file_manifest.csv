@@ -1,0 +1,79 @@
+file_name,relative_path,format,size_bytes,purpose,validation_status,data_source
+pachpokhari_sindhupalchok.kml.gpx,00_ORIGINAL_DATA/original_gpx/pachpokhari_sindhupalchok.kml.gpx,.gpx,9889,Geospatial Trail / Checkpoint Layer,Validated,Original User Input
+Panchpokhari.kml,00_ORIGINAL_DATA/original_gpx/Panchpokhari.kml,.kml,9889,Geospatial Trail / Checkpoint Layer,Validated,Original User Input
+01_original_gpx_audit_report.csv,01_GPS_AUDIT/csv/01_original_gpx_audit_report.csv,.csv,20621,Tabular GIS Data / Shot Breakdown,Validated,GPS Track / GIS Processing
+01_original_gpx_audit_report.pdf,01_GPS_AUDIT/reports/01_original_gpx_audit_report.pdf,.pdf,3742,Technical Engineering & Production Manual,Validated,GPS Track / GIS Processing
+10_route_checkpoints.csv,02_CLEAN_ROUTE_DATA/csv/10_route_checkpoints.csv,.csv,1290,Tabular GIS Data / Shot Breakdown,Validated,Derived / Processed
+11_route_distance_elevation_summary.csv,02_CLEAN_ROUTE_DATA/csv/11_route_distance_elevation_summary.csv,.csv,22011,Tabular GIS Data / Shot Breakdown,Validated,Copernicus 30m Global DEM
+panch_pokhari_checkpoints.csv,02_CLEAN_ROUTE_DATA/csv/panch_pokhari_checkpoints.csv,.csv,2261,Tabular GIS Data / Shot Breakdown,Validated,Derived / Processed
+panch_pokhari_checkpoints_map.png,02_CLEAN_ROUTE_DATA/csv/panch_pokhari_checkpoints_map.png,.png,280622,Graphic Asset / Topographic Map / Elevation Raster,Validated,Derived / Processed
+02_cleaned_route.geojson,02_CLEAN_ROUTE_DATA/geojson/02_cleaned_route.geojson,.geojson,39187,Geospatial Trail / Checkpoint Layer,Validated,Derived / Processed
+09_route_validation_metadata.json,02_CLEAN_ROUTE_DATA/geojson/09_route_validation_metadata.json,.json,780,Project Deliverable,Validated,Derived / Processed
+panch_pokhari_checkpoints.geojson,02_CLEAN_ROUTE_DATA/geojson/panch_pokhari_checkpoints.geojson,.geojson,5867,Geospatial Trail / Checkpoint Layer,Validated,Derived / Processed
+01_original_route.gpx,02_CLEAN_ROUTE_DATA/gpx/01_original_route.gpx,.gpx,29160,Geospatial Trail / Checkpoint Layer,Validated,GPS Track / GIS Processing
+02_cleaned_route.gpx,02_CLEAN_ROUTE_DATA/gpx/02_cleaned_route.gpx,.gpx,30421,Geospatial Trail / Checkpoint Layer,Validated,GPS Track / GIS Processing
+03_panch_pokhari_full_route.kml,02_CLEAN_ROUTE_DATA/kml/03_panch_pokhari_full_route.kml,.kml,11869,Geospatial Trail / Checkpoint Layer,Validated,GPS Track / GIS Processing
+04_panch_pokhari_checkpoints.kml,02_CLEAN_ROUTE_DATA/kml/04_panch_pokhari_checkpoints.kml,.kml,3498,Geospatial Trail / Checkpoint Layer,Validated,GPS Track / GIS Processing
+05_panch_pokhari_route_overview.kml,02_CLEAN_ROUTE_DATA/kml/05_panch_pokhari_route_overview.kml,.kml,12176,Geospatial Trail / Checkpoint Layer,Validated,GPS Track / GIS Processing
+06_road_access_route.kml,02_CLEAN_ROUTE_DATA/kml/06_road_access_route.kml,.kml,419,Geospatial Trail / Checkpoint Layer,Validated,GPS Track / GIS Processing
+07_trekking_route_only.kml,02_CLEAN_ROUTE_DATA/kml/07_trekking_route_only.kml,.kml,11611,Geospatial Trail / Checkpoint Layer,Validated,GPS Track / GIS Processing
+08_suspicious_or_disconnected_sections.kml,02_CLEAN_ROUTE_DATA/kml/08_suspicious_or_disconnected_sections.kml,.kml,345,Geospatial Trail / Checkpoint Layer,Validated,GPS Track / GIS Processing
+panch_pokhari_checkpoints.kml,02_CLEAN_ROUTE_DATA/kml/panch_pokhari_checkpoints.kml,.kml,4405,Geospatial Trail / Checkpoint Layer,Validated,GPS Track / GIS Processing
+04_panch_pokhari_dem.tif,03_ELEVATION_AND_DEM/dem/04_panch_pokhari_dem.tif,.tif,360134,Graphic Asset / Topographic Map / Elevation Raster,Validated,Copernicus 30m Global DEM
+05_panch_pokhari_3d_terrain.tif,03_ELEVATION_AND_DEM/dem/05_panch_pokhari_3d_terrain.tif,.tif,270140,Graphic Asset / Topographic Map / Elevation Raster,Validated,Copernicus 30m Global DEM
+route_elevations.json,03_ELEVATION_AND_DEM/dem/route_elevations.json,.json,18005,Project Deliverable,Validated,Copernicus 30m Global DEM
+01_panch_pokhari_elevation_profile.csv,03_ELEVATION_AND_DEM/elevation_profiles/01_panch_pokhari_elevation_profile.csv,.csv,17971,Tabular GIS Data / Shot Breakdown,Validated,Copernicus 30m Global DEM
+02_panch_pokhari_elevation_profile.png,03_ELEVATION_AND_DEM/elevation_profiles/02_panch_pokhari_elevation_profile.png,.png,214509,Graphic Asset / Topographic Map / Elevation Raster,Validated,Copernicus 30m Global DEM
+03_panch_pokhari_terrain_hillshade.tif,03_ELEVATION_AND_DEM/hillshade/03_panch_pokhari_terrain_hillshade.tif,.tif,90122,Graphic Asset / Topographic Map / Elevation Raster,Validated,Derived / Processed
+06_panch_pokhari_elevation_map.png,03_ELEVATION_AND_DEM/terrain_maps/06_panch_pokhari_elevation_map.png,.png,272525,Graphic Asset / Topographic Map / Elevation Raster,Validated,Copernicus 30m Global DEM
+07_panch_pokhari_terrain_analysis.pdf,03_ELEVATION_AND_DEM/terrain_maps/07_panch_pokhari_terrain_analysis.pdf,.pdf,264629,Technical Engineering & Production Manual,Validated,Derived / Processed
+checkpoints.geojson,04_QGIS_PROJECT/data/checkpoints.geojson,.geojson,5867,Geospatial Trail / Checkpoint Layer,Validated,Derived / Processed
+cleaned_route.geojson,04_QGIS_PROJECT/data/cleaned_route.geojson,.geojson,39187,Geospatial Trail / Checkpoint Layer,Validated,Derived / Processed
+dem.tif,04_QGIS_PROJECT/data/dem.tif,.tif,360134,Graphic Asset / Topographic Map / Elevation Raster,Validated,Copernicus 30m Global DEM
+hillshade.tif,04_QGIS_PROJECT/data/hillshade.tif,.tif,90122,Graphic Asset / Topographic Map / Elevation Raster,Validated,Derived / Processed
+panch_pokhari_master_project.qgs,04_QGIS_PROJECT/project/panch_pokhari_master_project.qgs,.qgs,3163,Project Deliverable,Validated,Derived / Processed
+panch_pokhari_master_project.qgz,04_QGIS_PROJECT/project/panch_pokhari_master_project.qgz,.qgz,1222,Project Deliverable,Validated,Derived / Processed
+panch_pokhari_checkpoints.kml,05_GOOGLE_EARTH_PRO/checkpoints/panch_pokhari_checkpoints.kml,.kml,1744,Geospatial Trail / Checkpoint Layer,Validated,GPS Track / GIS Processing
+panch_pokhari_destination.kml,05_GOOGLE_EARTH_PRO/placemarks/panch_pokhari_destination.kml,.kml,1054,Geospatial Trail / Checkpoint Layer,Validated,GPS Track / GIS Processing
+disconnected_sections.kml,05_GOOGLE_EARTH_PRO/route_files/disconnected_sections.kml,.kml,345,Geospatial Trail / Checkpoint Layer,Validated,GPS Track / GIS Processing
+full_route_overview.kml,05_GOOGLE_EARTH_PRO/route_files/full_route_overview.kml,.kml,12176,Geospatial Trail / Checkpoint Layer,Validated,GPS Track / GIS Processing
+panch_pokhari_full_route.kml,05_GOOGLE_EARTH_PRO/route_files/panch_pokhari_full_route.kml,.kml,11869,Geospatial Trail / Checkpoint Layer,Validated,GPS Track / GIS Processing
+road_access_route.kml,05_GOOGLE_EARTH_PRO/route_files/road_access_route.kml,.kml,419,Geospatial Trail / Checkpoint Layer,Validated,GPS Track / GIS Processing
+trekking_route_only.kml,05_GOOGLE_EARTH_PRO/route_files/trekking_route_only.kml,.kml,11611,Geospatial Trail / Checkpoint Layer,Validated,GPS Track / GIS Processing
+05_google_earth_studio_asset_checklist.txt,06_GOOGLE_EARTH_STUDIO/animation_guides/05_google_earth_studio_asset_checklist.txt,.txt,1299,Project Deliverable,Validated,Derived / Processed
+03_google_earth_studio_keyframe_guide.pdf,06_GOOGLE_EARTH_STUDIO/keyframes/03_google_earth_studio_keyframe_guide.pdf,.pdf,2522,Technical Engineering & Production Manual,Validated,Derived / Processed
+04_google_earth_studio_overlay_manifest.csv,06_GOOGLE_EARTH_STUDIO/overlays/04_google_earth_studio_overlay_manifest.csv,.csv,713,Tabular GIS Data / Shot Breakdown,Validated,Derived / Processed
+01_google_earth_studio_animation_plan.pdf,06_GOOGLE_EARTH_STUDIO/shot_plans/01_google_earth_studio_animation_plan.pdf,.pdf,3325,Technical Engineering & Production Manual,Validated,Derived / Processed
+02_google_earth_studio_shot_list.csv,06_GOOGLE_EARTH_STUDIO/shot_plans/02_google_earth_studio_shot_list.csv,.csv,2364,Tabular GIS Data / Shot Breakdown,Validated,Derived / Processed
+fusion_route_animation_setup.txt,07_ANIMATED_ROUTE/animation_scripts/fusion_route_animation_setup.txt,.txt,1268,Project Deliverable,Validated,Derived / Processed
+panch_pokhari_animation_sections.csv,07_ANIMATED_ROUTE/animation_scripts/panch_pokhari_animation_sections.csv,.csv,838,Tabular GIS Data / Shot Breakdown,Validated,Derived / Processed
+panch_pokhari_animation_track.geojson,07_ANIMATED_ROUTE/geojson/panch_pokhari_animation_track.geojson,.geojson,39187,Geospatial Trail / Checkpoint Layer,Validated,Derived / Processed
+panch_pokhari_route_overlay_4k.png,07_ANIMATED_ROUTE/png/panch_pokhari_route_overlay_4k.png,.png,59607,Graphic Asset / Topographic Map / Elevation Raster,Validated,Derived / Processed
+panch_pokhari_route_vector.svg,07_ANIMATED_ROUTE/svg/panch_pokhari_route_vector.svg,.svg,9092,Vector Motion Graphics,Validated,Derived / Processed
+panch_pokhari_route_curve.obj,08_BLENDER/geometry/panch_pokhari_route_curve.obj,.obj,13274,3D Himalayan Geometry,Validated,Derived / Processed
+panch_pokhari_terrain_mesh.mtl,08_BLENDER/geometry/panch_pokhari_terrain_mesh.mtl,.mtl,94,Project Deliverable,Validated,Derived / Processed
+panch_pokhari_terrain_mesh.obj,08_BLENDER/geometry/panch_pokhari_terrain_mesh.obj,.obj,1632694,3D Himalayan Geometry,Validated,Derived / Processed
+setup_blender_cinematic.py,08_BLENDER/scripts/setup_blender_cinematic.py,.py,2495,Project Deliverable,Validated,Derived / Processed
+README_BLENDER.txt,08_BLENDER/terrain/README_BLENDER.txt,.txt,800,Project Deliverable,Validated,Derived / Processed
+panch_pokhari_terrain_texture.tif,08_BLENDER/textures/panch_pokhari_terrain_texture.tif,.tif,270140,Graphic Asset / Topographic Map / Elevation Raster,Validated,Derived / Processed
+10_sound_design_guide.pdf,09_DAVINCI_RESOLVE/audio/10_sound_design_guide.pdf,.pdf,2583,Technical Engineering & Production Manual,Validated,Derived / Processed
+04_elevation_graph.png,09_DAVINCI_RESOLVE/graphs/04_elevation_graph.png,.png,165207,Graphic Asset / Topographic Map / Elevation Raster,Validated,Copernicus 30m Global DEM
+05_full_route_map.png,09_DAVINCI_RESOLVE/maps/05_full_route_map.png,.png,280622,Graphic Asset / Topographic Map / Elevation Raster,Validated,Derived / Processed
+06_route_overview.png,09_DAVINCI_RESOLVE/maps/06_route_overview.png,.png,272525,Graphic Asset / Topographic Map / Elevation Raster,Validated,Derived / Processed
+07_destination_map.png,09_DAVINCI_RESOLVE/maps/07_destination_map.png,.png,270140,Graphic Asset / Topographic Map / Elevation Raster,Validated,Derived / Processed
+08_documentary_narration.txt,09_DAVINCI_RESOLVE/narration/08_documentary_narration.txt,.txt,2969,Project Deliverable,Validated,Derived / Processed
+09_video_editing_timeline.csv,09_DAVINCI_RESOLVE/timeline/09_video_editing_timeline.csv,.csv,1347,Tabular GIS Data / Shot Breakdown,Validated,Derived / Processed
+11_davinci_resolve_editing_guide.pdf,09_DAVINCI_RESOLVE/timeline/11_davinci_resolve_editing_guide.pdf,.pdf,2474,Technical Engineering & Production Manual,Validated,Derived / Processed
+01_title_card.png,09_DAVINCI_RESOLVE/titles/01_title_card.png,.png,43498,Graphic Asset / Topographic Map / Elevation Raster,Validated,Derived / Processed
+02_closing_card.png,09_DAVINCI_RESOLVE/titles/02_closing_card.png,.png,43371,Graphic Asset / Topographic Map / Elevation Raster,Validated,Derived / Processed
+03_checkpoint_titles.csv,09_DAVINCI_RESOLVE/titles/03_checkpoint_titles.csv,.csv,723,Tabular GIS Data / Shot Breakdown,Validated,Derived / Processed
+01_PROJECT_OVERVIEW.pdf,10_DOCUMENTATION/pdf/01_PROJECT_OVERVIEW.pdf,.pdf,2356,Technical Engineering & Production Manual,Validated,Derived / Processed
+02_GPS_DATA_AUDIT.pdf,10_DOCUMENTATION/pdf/02_GPS_DATA_AUDIT.pdf,.pdf,3742,Technical Engineering & Production Manual,Validated,Derived / Processed
+03_ROUTE_VALIDATION_REPORT.pdf,10_DOCUMENTATION/pdf/03_ROUTE_VALIDATION_REPORT.pdf,.pdf,3915,Technical Engineering & Production Manual,Validated,Derived / Processed
+04_QGIS_WORKFLOW.pdf,10_DOCUMENTATION/pdf/04_QGIS_WORKFLOW.pdf,.pdf,2550,Technical Engineering & Production Manual,Validated,Derived / Processed
+05_GOOGLE_EARTH_PRO_GUIDE.pdf,10_DOCUMENTATION/pdf/05_GOOGLE_EARTH_PRO_GUIDE.pdf,.pdf,2748,Technical Engineering & Production Manual,Validated,Derived / Processed
+06_GOOGLE_EARTH_STUDIO_GUIDE.pdf,10_DOCUMENTATION/pdf/06_GOOGLE_EARTH_STUDIO_GUIDE.pdf,.pdf,3325,Technical Engineering & Production Manual,Validated,Derived / Processed
+07_ANIMATED_ROUTE_GUIDE.pdf,10_DOCUMENTATION/pdf/07_ANIMATED_ROUTE_GUIDE.pdf,.pdf,2318,Technical Engineering & Production Manual,Validated,Derived / Processed
+08_ELEVATION_ANALYSIS.pdf,10_DOCUMENTATION/pdf/08_ELEVATION_ANALYSIS.pdf,.pdf,264629,Technical Engineering & Production Manual,Validated,Derived / Processed
+09_DAVINCI_RESOLVE_GUIDE.pdf,10_DOCUMENTATION/pdf/09_DAVINCI_RESOLVE_GUIDE.pdf,.pdf,2474,Technical Engineering & Production Manual,Validated,Derived / Processed
+10_FINAL_PRODUCTION_CHECKLIST.pdf,10_DOCUMENTATION/pdf/10_FINAL_PRODUCTION_CHECKLIST.pdf,.pdf,2810,Technical Engineering & Production Manual,Validated,Derived / Processed

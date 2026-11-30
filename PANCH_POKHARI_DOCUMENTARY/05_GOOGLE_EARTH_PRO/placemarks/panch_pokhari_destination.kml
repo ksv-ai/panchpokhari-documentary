@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>Panch Pokhari Sacred Lakes Destination</name>
+  <Style id="lakeIcon">
+    <IconStyle>
+      <scale>1.5</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/shapes/water.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>1.2</scale><color>ff00ffff</color></LabelStyle>
+  </Style>
+  <Placemark>
+    <name>Panch Pokhari (4,054m)</name>
+    <description><![CDATA[
+      <h2>Panch Pokhari Sacred Glacial Lakes</h2>
+      <p><b>Elevation:</b> 4,054 meters (13,300 ft)</p>
+      <p><b>District:</b> Sindhupalchok, Nepal</p>
+      <p><b>Significance:</b> Sacred pilgrimage site featuring 5 pristine glacial tarns dedicated to Lord Shiva, resting beneath the Dorje Lakpa and Jugal Himal massif.</p>
+    ]]></description>
+    <styleUrl>#lakeIcon</styleUrl>
+    <Point>
+      <altitudeMode>absolute</altitudeMode>
+      <coordinates>85.713410,28.042700,4054.0</coordinates>
+    </Point>
+  </Placemark>
+</Document>
+</kml>

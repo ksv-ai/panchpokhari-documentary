@@ -1,0 +1,11 @@
+track_type,clip_name,timecode_in,timecode_out,duration,video_asset,audio_track,notes
+Video 1,Globe Zoom,00:00:00:00,00:00:15:00,15s,SHOT_01_Earth_Studio.mov,Himalayan Ambience + Wind,Fade in from black
+Video 2,Title Card Overlay,00:00:05:00,00:00:13:00,8s,01_title_card.png,None,Opacity dissolve 1.5s
+Video 1,Sindhupalchok Intro,00:00:15:00,00:00:35:00,20s,SHOT_02_Earth_Studio.mov,Ethnic Bansuri Flute enters,Smooth motion blur
+Video 1,Road Transit Corridor,00:00:35:00,00:00:55:00,20s,SHOT_03_Earth_Studio.mov,Jeep rumbling + River sound,Show road checkpoint titles
+Video 1,Trek Trail Overview,00:00:55:00,00:01:30:00,35s,SHOT_04_Earth_Studio.mov,Acoustic Guitar & Strings,Animated line write-on begins
+Video 1,Cinematic Ridge Flyover,00:01:30:00,00:02:10:00,40s,SHOT_05_Earth_Studio.mov,Swell in orchestral strings,Dynamic 3D terrain tilt
+Video 1,Elevation Climb & HUD,00:02:10:00,00:02:40:00,30s,SHOT_06_Earth_Studio.mov,Ticking counter / wind gust,Overlay 04_elevation_graph.png
+Video 1,Destination 360 Orbit,00:02:40:00,00:03:30:00,50s,SHOT_07_Earth_Studio.mov,Temple bells + Grand climax,Full reveal of 5 lakes
+Video 1,Panoramic Closing View,00:03:30:00,00:04:00:00,30s,SHOT_08_Earth_Studio.mov,Mellow flute outro,Fade to black at 03:58
+Video 2,Closing Card Overlay,00:03:40:00,00:03:55:00,15s,02_closing_card.png,None,Crossfade

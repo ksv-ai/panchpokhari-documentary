@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>Panch Pokhari Trek Checkpoints</name>
+  <Placemark>
+    <name>Kathmandu (Staging Hub)</name>
+    <description><![CDATA[<b>Elevation:</b> 1400.0 m<br/><b>Section:</b> Road Access Stage 1<br/><b>Dist from Start:</b> 0.0 km<br/><b>Notes:</b> National capital, expedition equipment check and staging base.]]></description>
+    <Point>
+      <coordinates>85.324,27.7172,1400.0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Sankhu Ancient Gate</name>
+    <description><![CDATA[<b>Elevation:</b> 1450.0 m<br/><b>Section:</b> Road Access Stage 1<br/><b>Dist from Start:</b> 16.5 km<br/><b>Notes:</b> Historic eastern Kathmandu valley road terminus and pass gateway.]]></description>
+    <Point>
+      <coordinates>85.4633,27.7314,1450.0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Melamchi Pul Bazaar</name>
+    <description><![CDATA[<b>Elevation:</b> 870.0 m<br/><b>Section:</b> Road Access Stage 2<br/><b>Dist from Start:</b> 43.0 km<br/><b>Notes:</b> Commercial hub at the confluence of Melamchi and Indrawati rivers.]]></description>
+    <Point>
+      <coordinates>85.5819,27.8308,870.0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Tipeni River Crossing</name>
+    <description><![CDATA[<b>Elevation:</b> 1200.0 m<br/><b>Section:</b> Road Access Stage 3<br/><b>Dist from Start:</b> 56.0 km<br/><b>Notes:</b> Local vehicle halt before climbing into the upper Tamang villages.]]></description>
+    <Point>
+      <coordinates>85.6025,27.892,1200.0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Bhotang Trailhead</name>
+    <description><![CDATA[<b>Elevation:</b> 1852.0 m<br/><b>Section:</b> Trek Stage 1<br/><b>Dist from Start:</b> 72.0 km<br/><b>Notes:</b> End of dirt road. Official pedestrian trailhead starting the foot journey.]]></description>
+    <Point>
+      <coordinates>85.656662,27.979527,1852.0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Deurali Ridge Saddle</name>
+    <description><![CDATA[<b>Elevation:</b> 2210.0 m<br/><b>Section:</b> Trek Stage 1<br/><b>Dist from Start:</b> 74.1 km<br/><b>Notes:</b> Scenic saddle with chortens overlooking the Melamchi valley basin.]]></description>
+    <Point>
+      <coordinates>85.67139,27.98581,2210.0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Tupi Danda Resting Camp</name>
+    <description><![CDATA[<b>Elevation:</b> 2320.0 m<br/><b>Section:</b> Trek Stage 2<br/><b>Dist from Start:</b> 77.8 km<br/><b>Notes:</b> Rhododendron forest lodge and camping plateau.]]></description>
+    <Point>
+      <coordinates>85.67993,27.98613,2320.0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Contour Traverse Point</name>
+    <description><![CDATA[<b>Elevation:</b> 2980.0 m<br/><b>Section:</b> Trek Stage 2<br/><b>Dist from Start:</b> 81.5 km<br/><b>Notes:</b> Sub-alpine rocky cliff crossing transitioning from forest to open ridge.]]></description>
+    <Point>
+      <coordinates>85.70679,27.99342,2980.0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Noshyampati Ridge Camp</name>
+    <description><![CDATA[<b>Elevation:</b> 3680.0 m<br/><b>Section:</b> Trek Stage 3<br/><b>Dist from Start:</b> 84.2 km<br/><b>Notes:</b> High altitude windswept rest houses (dharmasalas) along exposed knife-edge spine.]]></description>
+    <Point>
+      <coordinates>85.72837,28.00943,3680.0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Laurebina Pass & Viewpoint</name>
+    <description><![CDATA[<b>Elevation:</b> 3920.0 m<br/><b>Section:</b> Trek Stage 3<br/><b>Dist from Start:</b> 87.1 km<br/><b>Notes:</b> Crest offering majestic views of Dorje Lakpa (6,966m) and Phurbi Chyachu.]]></description>
+    <Point>
+      <coordinates>85.71961,28.03195,3920.0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Panch Pokhari Sacred Lakes</name>
+    <description><![CDATA[<b>Elevation:</b> 4054.0 m<br/><b>Section:</b> Final Destination<br/><b>Dist from Start:</b> 88.5 km<br/><b>Notes:</b> Cluster of five sacred glacial lakes and Shiva temple at 4,054m.]]></description>
+    <Point>
+      <coordinates>85.71341,28.0427,4054.0</coordinates>
+    </Point>
+  </Placemark>
+</Document>
+</kml>

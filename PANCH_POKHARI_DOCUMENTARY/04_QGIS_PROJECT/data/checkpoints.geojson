@@ -1,0 +1,214 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kathmandu (Staging Hub)",
+        "elevation": 1400.0,
+        "section": "Road Access Stage 1",
+        "distance_from_start_km": 0.0,
+        "description": "National capital, expedition equipment check and staging base.",
+        "verification_status": "Verified Reference"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.324,
+          27.7172,
+          1400.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sankhu Ancient Gate",
+        "elevation": 1450.0,
+        "section": "Road Access Stage 1",
+        "distance_from_start_km": 16.5,
+        "description": "Historic eastern Kathmandu valley road terminus and pass gateway.",
+        "verification_status": "Verified Reference"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.4633,
+          27.7314,
+          1450.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Melamchi Pul Bazaar",
+        "elevation": 870.0,
+        "section": "Road Access Stage 2",
+        "distance_from_start_km": 43.0,
+        "description": "Commercial hub at the confluence of Melamchi and Indrawati rivers.",
+        "verification_status": "Verified Reference"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5819,
+          27.8308,
+          870.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tipeni River Crossing",
+        "elevation": 1200.0,
+        "section": "Road Access Stage 3",
+        "distance_from_start_km": 56.0,
+        "description": "Local vehicle halt before climbing into the upper Tamang villages.",
+        "verification_status": "Verified Reference"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.6025,
+          27.892,
+          1200.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bhotang Trailhead",
+        "elevation": 1852.0,
+        "section": "Trek Stage 1",
+        "distance_from_start_km": 72.0,
+        "description": "End of dirt road. Official pedestrian trailhead starting the foot journey.",
+        "verification_status": "Verified in GPS Track"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.656662,
+          27.979527,
+          1852.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Deurali Ridge Saddle",
+        "elevation": 2210.0,
+        "section": "Trek Stage 1",
+        "distance_from_start_km": 74.1,
+        "description": "Scenic saddle with chortens overlooking the Melamchi valley basin.",
+        "verification_status": "Verified in GPS Track"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.67139,
+          27.98581,
+          2210.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tupi Danda Resting Camp",
+        "elevation": 2320.0,
+        "section": "Trek Stage 2",
+        "distance_from_start_km": 77.8,
+        "description": "Rhododendron forest lodge and camping plateau.",
+        "verification_status": "Verified in GPS Track"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.67993,
+          27.98613,
+          2320.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Contour Traverse Point",
+        "elevation": 2980.0,
+        "section": "Trek Stage 2",
+        "distance_from_start_km": 81.5,
+        "description": "Sub-alpine rocky cliff crossing transitioning from forest to open ridge.",
+        "verification_status": "Verified in GPS Track"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.70679,
+          27.99342,
+          2980.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Noshyampati Ridge Camp",
+        "elevation": 3680.0,
+        "section": "Trek Stage 3",
+        "distance_from_start_km": 84.2,
+        "description": "High altitude windswept rest houses (dharmasalas) along exposed knife-edge spine.",
+        "verification_status": "Verified in GPS Track"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.72837,
+          28.00943,
+          3680.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Laurebina Pass & Viewpoint",
+        "elevation": 3920.0,
+        "section": "Trek Stage 3",
+        "distance_from_start_km": 87.1,
+        "description": "Crest offering majestic views of Dorje Lakpa (6,966m) and Phurbi Chyachu.",
+        "verification_status": "Verified in GPS Track"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.71961,
+          28.03195,
+          3920.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Panch Pokhari Sacred Lakes",
+        "elevation": 4054.0,
+        "section": "Final Destination",
+        "distance_from_start_km": 88.5,
+        "description": "Cluster of five sacred glacial lakes and Shiva temple at 4,054m.",
+        "verification_status": "Verified Destination"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.71341,
+          28.0427,
+          4054.0
+        ]
+      }
+    }
+  ]
+}

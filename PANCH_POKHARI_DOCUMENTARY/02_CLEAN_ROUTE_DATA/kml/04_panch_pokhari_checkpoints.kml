@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>Panch Pokhari Checkpoints & Landmarks</name>
+  <Placemark>
+    <name>Kathmandu (Start Hub)</name>
+    <description><![CDATA[Elevation: 1400.0 m<br/>Category: Road Hub<br/>Notes: Capital city and expedition staging point.]]></description>
+    <Point>
+      <coordinates>85.324,27.7172,1400.0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Sankhu</name>
+    <description><![CDATA[Elevation: 1450.0 m<br/>Category: Road Village<br/>Notes: Historic ancient valley gateway.]]></description>
+    <Point>
+      <coordinates>85.4633,27.7314,1450.0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Melamchi Pul Bazaar</name>
+    <description><![CDATA[Elevation: 870.0 m<br/>Category: Road Town<br/>Notes: Confluence of Indrawati and Melamchi rivers.]]></description>
+    <Point>
+      <coordinates>85.5819,27.8308,870.0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Tipeni</name>
+    <description><![CDATA[Elevation: 1200.0 m<br/>Category: Road Settlement<br/>Notes: River valley checkpoint.]]></description>
+    <Point>
+      <coordinates>85.6025,27.892,1200.0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Bhotang Trailhead</name>
+    <description><![CDATA[Elevation: 1852.0 m<br/>Category: Trek Trailhead<br/>Notes: End of jeep road; official start of walking trail.]]></description>
+    <Point>
+      <coordinates>85.656662,27.979527,1852.0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Deurali Ridge</name>
+    <description><![CDATA[Elevation: 2210.0 m<br/>Category: Trek Rest Stop<br/>Notes: First ridge saddle overlooking Melamchi valley.]]></description>
+    <Point>
+      <coordinates>85.67139,27.98581,2210.0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Tupi Danda</name>
+    <description><![CDATA[Elevation: 2320.0 m<br/>Category: Trek Camp<br/>Notes: Dense rhododendron forest resting hub and tea stall.]]></description>
+    <Point>
+      <coordinates>85.67993,27.98613,2320.0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Traverse Ridge (Contour)</name>
+    <description><![CDATA[Elevation: 2980.0 m<br/>Category: Trek Waypoint<br/>Notes: High cliff traverse before ascending the upper ridge.]]></description>
+    <Point>
+      <coordinates>85.70679,27.99342,2980.0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Noshyampati</name>
+    <description><![CDATA[Elevation: 3680.0 m<br/>Category: High Alpine Camp<br/>Notes: Historic pilgrim rest shelters along the open rocky spine.]]></description>
+    <Point>
+      <coordinates>85.72837,28.00943,3680.0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Laurebina Pass Viewpoint</name>
+    <description><![CDATA[Elevation: 3920.0 m<br/>Category: Pass Viewpoint<br/>Notes: Panoramic vantage offering vistas of Jugal Himal.]]></description>
+    <Point>
+      <coordinates>85.71961,28.03195,3920.0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Panch Pokhari Sacred Lakes</name>
+    <description><![CDATA[Elevation: 4054.0 m<br/>Category: Sacred Lake Destination<br/>Notes: Cluster of five sacred glacial lakes at the base of Jugal Himal.]]></description>
+    <Point>
+      <coordinates>85.71341,28.0427,4054.0</coordinates>
+    </Point>
+  </Placemark>
+</Document>
+</kml>
