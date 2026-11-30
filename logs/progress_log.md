@@ -172,3 +172,8 @@
 - **Date/Time**: 2026-11-30 20:47:12 +05:45
 - **Changes**: Tightened the Kathmandu (`Shiva Chowk, Narayantar`) hover from 6.4s (`Frames 210–401`) down to **2.5s (`Frames 210–285`)** in `PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp` and `single_continuous_2min_timeline.csv`, keeping total duration `4,500` frames (`2:30 @ 30fps`). Updated `PANCH_POKHARI_DOCUMENTARY_ASSETS.zip`.
 - **Status**: Verified.
+
+## Stage: Set Video Duration to 2:15 (4,050 Frames)
+- **Date/Time**: 2026-11-30 20:48:10 +05:45
+- **Changes**: Updated `PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp` duration (`settings.duration`, `scenes[0].duration`, `playbackManager.range.end`) from `4,500` frames (`2:30`) to **`4,050` frames (`2:15 @ 30fps`)**, preserving all 194 normalized keyframes (`0.0` to `1.0`). Updated `single_continuous_2min_timeline.csv` and `PANCH_POKHARI_DOCUMENTARY_ASSETS.zip`.
+- **Status**: Verified.

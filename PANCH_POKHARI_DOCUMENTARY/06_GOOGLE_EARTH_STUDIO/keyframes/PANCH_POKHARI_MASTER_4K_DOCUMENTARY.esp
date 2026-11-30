@@ -7,7 +7,7 @@
       "width": 3840,
       "height": 2160
     },
-    "duration": 4500,
+    "duration": 4050,
     "timeFormat": "frames"
   },
   "scenes": [
@@ -17,7 +17,7 @@
         "logarithmic": false,
         "groupedPosition": true
       },
-      "duration": 4500,
+      "duration": 4050,
       "attributes": [
         {
           "type": "cameraGroup",
@@ -3989,7 +3989,7 @@
   "playbackManager": {
     "range": {
       "start": 0,
-      "end": 4500
+      "end": 4050
     }
   }
 }
