@@ -71,3 +71,8 @@
 - **Date/Time**: 2026-11-30 18:07:55 +05:45
 - **Changes**: Scaled `PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp` duration to `3600` frames (2:00 @ 30fps) while preserving all 116 normalized keyframes (`0.0` to `1.0`). Created `single_continuous_2min_timeline.csv` and updated `PANCH_POKHARI_DOCUMENTARY_ASSETS.zip`.
 - **Status**: Verified (`3600` frames, 116 keyframes, frames `0` to `3600`).
+
+## Stage: Mountain Peak Horizon & Panoramic Revolve Update
+- **Date/Time**: 2026-11-30 18:17:45 +05:45
+- **Changes**: Updated `PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp` (99 keyframes, 3,600 frames @ 30fps) with higher horizon tilts (76°–83°) and panoramic mountain-peak revolves at Deurali Ridge, Tangu Kharka / Tupi Danda, Noshyampati Ridge, and Panch Pokhari Viewpoint to showcase Dorje Lakpa (6,966m), Loenpo Gang (6,979m), Phurbi Chyachu (6,637m), and Langtang Lirung (7,227m). Added Folder 4 (Himalayan White Peaks) and Panch Pokhari Viewpoint to `PANCH_POKHARI_ALL_IN_ONE_BUS_AND_TREK.kml`.
+- **Status**: Verified.

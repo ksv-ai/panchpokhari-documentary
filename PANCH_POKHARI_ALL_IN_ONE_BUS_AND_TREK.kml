@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
-  <name>Panch Pokhari Complete Route (Bus + Trek + Checkpoints)</name>
+  <name>Panch Pokhari Complete Route (Bus + Trek + Peaks)</name>
   <Style id="busLine">
     <LineStyle><color>ff00ffff</color><width>5</width></LineStyle>
   </Style>
@@ -11,6 +11,10 @@
   <Style id="cpIcon">
     <IconStyle><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon></IconStyle>
     <LabelStyle><scale>1.0</scale><color>ffffffff</color></LabelStyle>
+  </Style>
+  <Style id="peakIcon">
+    <IconStyle><scale>1.25</scale><Icon><href>http://maps.google.com/mapfiles/kml/shapes/triangle.png</href></Icon></IconStyle>
+    <LabelStyle><scale>1.1</scale><color>ffffffaa</color></LabelStyle>
   </Style>
   <Folder>
     <name>1. Bus / Road Route (Kathmandu to Bhotang)</name>
@@ -25,7 +29,7 @@
     </Placemark>
   </Folder>
   <Folder>
-    <name>2. Trekking Trail (Bhotang to Panch Pokhari)</name>
+    <name>2. Trekking Trail (Bhotang / Chhimti to Panch Pokhari)</name>
     <Placemark>
       <name>Panch Pokhari Trekking Trail</name>
       <styleUrl>#trekLine</styleUrl>
@@ -37,7 +41,7 @@
     </Placemark>
   </Folder>
   <Folder>
-    <name>3. Checkpoints &amp; Landmarks</name>
+    <name>3. Checkpoints &amp; Viewpoints</name>
     <Placemark>
       <name>Kathmandu (Start Hub)</name>
       <description><![CDATA[Elevation: 1400.0 m<br/>Type: Road Hub<br/>Capital city and expedition staging point.]]></description>
@@ -135,6 +139,54 @@
       <Point>
         <altitudeMode>clampToGround</altitudeMode>
         <coordinates>85.71341,28.0427,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Panch Pokhari Viewpoint (4,150 m)</name>
+      <description><![CDATA[High ridge viewpoint above the five sacred lakes offering 360-degree views of Dorje Lakpa, Loenpo Gang, Phurbi Chyachu, and Langtang Lirung.]]></description>
+      <styleUrl>#cpIcon</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>85.711500,28.045000,0</coordinates>
+      </Point>
+    </Placemark>
+  </Folder>
+  <Folder>
+    <name>4. Himalayan White Peaks (Visible Along Route)</name>
+    <Placemark>
+      <name>Dorje Lakpa (6,966 m)</name>
+      <description><![CDATA[Elevation: 6966 m<br/>Prominent snow-capped peak of Jugal Himal visible from Chhimti, Deurali, Tangu Kharka, Noshyampati, and Panch Pokhari Viewpoint.]]></description>
+      <styleUrl>#peakIcon</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>85.78111,28.17389,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Loenpo Gang (6,979 m)</name>
+      <description><![CDATA[Elevation: 6979 m<br/>High snow peak of Jugal Himal on the Nepal-Tibet border, towering north-northeast of Panch Pokhari.]]></description>
+      <styleUrl>#peakIcon</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>85.79944,28.19556,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Phurbi Chyachu (6,637 m)</name>
+      <description><![CDATA[Elevation: 6637 m<br/>Dramatic white Himalayan peak east-northeast of Panch Pokhari.]]></description>
+      <styleUrl>#peakIcon</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>85.8719,28.1306,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Langtang Lirung (7,227 m)</name>
+      <description><![CDATA[Elevation: 7227 m<br/>Highest peak in the Langtang Himal range, visible northwest from the high ridges and Panch Pokhari Viewpoint.]]></description>
+      <styleUrl>#peakIcon</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>85.5194,28.2558,0</coordinates>
       </Point>
     </Placemark>
   </Folder>
