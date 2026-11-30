@@ -149,3 +149,13 @@
     - **2,850 – 3,030 (6s)**: Linger at **eye-level (`4,385 m` ASL, `tilt 85.5°`, `hdg 22° -> 1°`)** framing the white Himalayan peaks (Dorje Lakpa & Loenpo Gang) from the Viewpoint.
     - **3,030 – 3,600 (19s)**: Full **360° orbit (`1° -> 359°`) from that eye-level Viewpoint** (`tilt 85.5° -> 78.0°`, `alt 4,385 m -> 4,695 m`) with gentle zoom-out.
 - **Status**: Verified.
+
+## Stage: Extend Video to 2:30 (4,500 Frames), Slower Kathmandu/Bus/360° & Full Peak Tops
+- **Date/Time**: 2026-11-30 20:20:20 +05:45
+- **Changes**:
+  - Updated `PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp` to `4,500` frames (`2:30 @ 30fps`, `194` keyframes):
+    - **Kathmandu Bus Start Hover (Frames 450–630, 6s)**: Slow linger at Shiva Chowk, Narayantar (`1,345 m`).
+    - **Slower Bus Route (Frames 630–1,380, 25s)**: Smooth 25s transit through Sankhu, Jaharsingh Pauwa, Melamchi, Tipeni, Bhotang, and Chhimti.
+    - **Zoomed-Out Trekking Route (Frames 1,560–3,120, 52s)**: Raised trail clearance to `1,150 m -> 650 m` AGL (`65° -> 69°` tilt) for wider valley/ridge visibility.
+    - **Slower 360° Viewpoint Orbit & Full Peak Tops (Frames 3,510–4,500, 33s)**: Slowed 360° orbit to 33s (`1° -> 359°`) while zooming out (`340 m -> 1,150 m` AGL, `5,395 m` ASL, `82° -> 72°` tilt) so the tops of all Himalayan peaks are clearly visible.
+- **Status**: Verified.
