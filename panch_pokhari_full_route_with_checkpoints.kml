@@ -152,13 +152,13 @@
         </LineString>
       </Placemark>
       <Placemark>
-        <name>External Verified Extension: Panch Pokhari Lakes to 4,300m Viewpoint</name>
-        <description>External reference ridge climb from Panch Pokhari main basin (4,060m) to Furkemani Danda Viewpoint (4,300m). Not present in original GPX.</description>
+        <name>Panch Pokhari Lakes to Viewpoint Top (4,245m)</name>
+        <description>Ridge climb from Panch Pokhari main basin (4,060m) to the actual summit viewpoint (4,245m).</description>
         <styleUrl>#altRouteStyle</styleUrl>
         <LineString>
           <tessellate>1</tessellate>
           <altitudeMode>clampToGround</altitudeMode>
-          <coordinates>85.713410,28.042700,4060.00 85.715800,28.045600,4185.00 85.718500,28.048800,4300.00</coordinates>
+          <coordinates>85.713410,28.042700,4060.00 85.716400,28.044700,4167.00 85.718400,28.045700,4245.00</coordinates>
         </LineString>
       </Placemark>
     </Folder>
@@ -347,12 +347,12 @@
         </Point>
       </Placemark>
       <Placemark>
-        <name>Panch Pokhari Viewpoint (4,300m)</name>
-        <description>Furkemani Danda viewpoint overlooking Jugal Himal &amp; Langtang peaks.</description>
+        <name>Panch Pokhari Viewpoint (4,245m)</name>
+        <description>Actual ridge summit viewpoint overlooking the 5 sacred lakes, Dorje Lakpa (6,966m), and Loenpo Gang (6,979m).</description>
         <styleUrl>#viewpointStyle</styleUrl>
         <Point>
           <altitudeMode>clampToGround</altitudeMode>
-          <coordinates>85.718500,28.048800,4300.0</coordinates>
+          <coordinates>85.718400,28.045700,4245.0</coordinates>
         </Point>
       </Placemark>
     </Folder>

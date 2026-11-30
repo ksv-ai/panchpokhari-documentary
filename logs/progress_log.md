@@ -102,3 +102,10 @@
   - Updated `panch_pokhari_full_route_with_checkpoints.kml`: Styled Bus/Road route in Bright Golden-Yellow (`#ff00d7ff`, width 5), Trekking route in Vibrant Red-Orange/Crimson (`#ff0033ff` / `#ff0000ee`, width 6), Viewpoint Extension in Electric Cyan (`#ffffff00`), and added `04_Highlighted_Main_Checkpoints` (15 placemarks from Shiva Chowk Narayantar, Sankhu, Jaharsingh Pauwa, Melamchi, Tipeni, Bhotang, Chhimti, Deurali, Tuppi Danda/Tangu Kharka, Rato Mato, Chokar Danda, Noshyampati, Laurebina Pass, Panch Pokhari Lakes, Viewpoint) plus `05_Country_and_Region_Labels`.
   - Synced `PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp` (114 keyframes, 3,600 frames @ 30fps) to start at Full Globe (24M m) -> India & Nepal -> Shiva Chowk Narayantar -> 25s slow bus route -> 419-pt trek -> earlier Panch Pokhari orbit & crane pull-back (without low-angle mountain revolve).
 - **Status**: Verified.
+
+## Stage: Fix Viewpoint Ridge Top & Eye-Level Peaks Finale
+- **Date/Time**: 2026-11-30 18:54:00 +05:45
+- **Changes**:
+  - Updated `panch_pokhari_full_route_with_checkpoints.kml`: Aligned the cyan viewpoint path and `Panch Pokhari Viewpoint (4,245m)` marker to the actual ridge summit `(85.718400, 28.045700, 4245.0m)` verified via Copernicus DEM.
+  - Updated `PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp` (96 keyframes, 3,600 frames @ 30fps): Started outside Earth in deep space (`45,000,000 m`) -> full globe (`20,000,000 m`) -> India & Nepal -> Kathmandu -> 25s bus route -> 419-pt trail -> Lakes & Viewpoint -> Eye-level Himalayan peaks finale (`lat=27.989°, lon=85.686°, alt=4,810m, pan=25.5°, tilt=88.5°`) matching the user's reference framing.
+- **Status**: Verified.
