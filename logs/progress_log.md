@@ -196,3 +196,8 @@
     - **11.5s Smooth Opening (Frames 0–345)**: 16 dense keyframes using logarithmic altitude interpolation (`45,000,000 m -> 9,845 m`) + cosine ease-in-out centered on Nepal/Kathmandu.
     - **38s Slow 360° Viewpoint-Level Orbit (Frames 3,360–4,500)**: Revolves slowly `1° -> 359°` right from the reference Viewpoint level (`lat=28.044°, lon=85.719°, alt=4,281 m -> 4,340 m, tilt ~91.1° -> 89.6°`).
 - **Status**: Verified.
+
+## Stage: Smooth 8-Second Space-to-Kathmandu Opening (6-Frame Dense Sampling)
+- **Date/Time**: 2026-11-30 21:03:45 +05:45
+- **Changes**: Updated opening (`Frames 0–240`, 8.0s) in `PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp` (`239` keyframes, `4,500` frames = `2:30 @ 30fps`) using 41 dense keyframes sampled every 6 frames (0.2s) along a logarithmic + cosine-eased curve from `45,000,000 m` down to Kathmandu (`9,845 m`), eliminating linear keyframe kinks while speeding up the opening to Kathmandu. Updated `single_continuous_2min_timeline.csv` and `PANCH_POKHARI_DOCUMENTARY_ASSETS.zip`.
+- **Status**: Verified.
