@@ -1,8 +1,8 @@
 keyframe_index,frame_number,timecode,scene_label,camera_lat,camera_lon,camera_alt_m,tilt_deg,heading_deg
-1,0,00:00.00,Outside Earth in Deep Space,20.000000,82.000000,45000000.0,0.0,0.0
-2,90,00:03.00,Full Globe Reveal,21.000000,82.500000,20000000.0,0.0,0.0
-3,210,00:07.00,India & Nepal Regional View,22.656275,83.730536,1800000.0,10.0,5.0
-4,330,00:11.00,Zooming to Kathmandu Valley,27.296742,85.157190,91345.0,30.0,25.0
+1,0,00:00.00,Outside Earth (Centered on Nepal/Kathmandu),27.720438,85.379426,45000000.0,0.0,0.0
+2,90,00:03.00,Full Globe Reveal (Centered on Nepal/Kathmandu),27.720438,85.379426,18000000.0,0.0,0.0
+3,210,00:07.00,Nepal & Himalayas View (Centered on Kathmandu),24.948401,84.561239,1501345.0,12.0,15.0
+4,330,00:11.00,Zooming Straight to Kathmandu Valley,27.282144,85.094896,91345.0,32.0,30.0
 5,450,00:15.00,"Shiva Chowk, Narayantar (Bus Start)",27.664289,85.288934,9845.0,52.0,55.0
 6,530,00:17.67,Bus Route: Sankhu,27.677907,85.365660,8862.0,56.0,60.0
 7,610,00:20.33,Bus Route: Jaharsingh Pauwa,27.695470,85.436760,8580.0,58.0,48.0

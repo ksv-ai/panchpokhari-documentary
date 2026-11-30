@@ -135,3 +135,8 @@
     - **Approach to 4,245m Viewpoint (Frames 2640–2880, 8s)**: Faster 8s glide over the 5 lakes onto the `4,245 m` Viewpoint.
     - **Full 360° Viewpoint Orbit + Smooth Zoom-Out (Frames 2880–3600, 24s)**: Complete `1.0° -> 359.0°` orbit centered on the `4,245 m` Viewpoint (`28.0457°, 85.7184°`) sampled every 15 frames with cosine/cubic easing while smoothly zooming out from `320 m` to `1,450 m` above the ridge (`5,695 m` ASL, `64°` tilt) with zero `360°->0°` wrap.
 - **Status**: Verified.
+
+## Stage: Center Opening Keyframes on Nepal & Kathmandu
+- **Date/Time**: 2026-11-30 19:22:05 +05:45
+- **Changes**: Updated the first 4 keyframes (Frames `0`, `90`, `210`, `330`) in `PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp` and `single_continuous_2min_timeline.csv` so the entire space-to-ground zoom stays centered directly on **Nepal / Kathmandu (`27.720438°, 85.379426°`)** instead of pointing at India. Updated `PANCH_POKHARI_DOCUMENTARY_ASSETS.zip`.
+- **Status**: Verified.
