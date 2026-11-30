@@ -87,3 +87,11 @@
 - **Date/Time**: 2026-11-30 18:24:30 +05:45
 - **Changes**: Restored `PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp` (115 keyframes, 3,600 frames @ 30fps) and `single_continuous_2min_timeline.csv` from commit `421582b` (smooth Globe -> India/Nepal -> Kathmandu -> Bus -> Trail -> Panch Pokhari Orbit -> Pull-back, without mid-trail peak revolves), while keeping the video-renderable KML labels in `PANCH_POKHARI_ALL_IN_ONE_BUS_AND_TREK.kml`. Updated `PANCH_POKHARI_DOCUMENTARY_ASSETS.zip`.
 - **Status**: Verified.
+
+## Stage: Tune ESP Globe Start, Bus Pacing, and Low-Angle Ending
+- **Date/Time**: 2026-11-30 18:37:45 +05:45
+- **Changes**:
+  - **Opening**: Started at `24,000,000 m` altitude (`lat=20°, lon=82°, tilt=0°`) for a full round Earth globe view before zooming into India & Nepal and Kathmandu.
+  - **Bus Route Pacing**: Expanded Kathmandu -> Bhotang road transit to 25 seconds (Frames `450–1200`) at `3,500m–7,500m` clearance for smooth, relaxed speed.
+  - **Ending Horizon**: Lowered Panch Pokhari orbit & pull-back to `260m–550m` above lake level (`4,314m–4,604m` ASL) with `76°–80°` tilt so the white Himalayan peaks tower behind the lakes from a ground-level perspective.
+- **Status**: Verified (`112` keyframes, `3,600` frames).
