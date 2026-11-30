@@ -82,3 +82,8 @@
 - **Reason**: Google Earth Studio's built-in Map Styles (default borders/place names) are strictly viewport navigation aids and are not rendered into exported videos. Only KML overlays render into the final video.
 - **Changes**: Added Folder 5 (NEPAL, INDIA, SINDHUPALCHOK, LANGTANG NATIONAL PARK) with high-contrast large LabelStyle (scale 1.8–2.2) and boosted checkpoint/peak label scales (1.4–1.5) in `PANCH_POKHARI_ALL_IN_ONE_BUS_AND_TREK.kml` and updated `PANCH_POKHARI_DOCUMENTARY_ASSETS.zip`.
 - **Status**: Verified.
+
+## Stage: Restore Clean 2-Minute ESP Without Mid-Trail Revolves
+- **Date/Time**: 2026-11-30 18:24:30 +05:45
+- **Changes**: Restored `PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp` (115 keyframes, 3,600 frames @ 30fps) and `single_continuous_2min_timeline.csv` from commit `421582b` (smooth Globe -> India/Nepal -> Kathmandu -> Bus -> Trail -> Panch Pokhari Orbit -> Pull-back, without mid-trail peak revolves), while keeping the video-renderable KML labels in `PANCH_POKHARI_ALL_IN_ONE_BUS_AND_TREK.kml`. Updated `PANCH_POKHARI_DOCUMENTARY_ASSETS.zip`.
+- **Status**: Verified.
