@@ -126,3 +126,12 @@
     - **Chhimti Transition (Frames 1140–1320, 6s)**: Sped up from 12s to 6s with smooth cosine ease-in-out.
     - **Extended Panch Pokhari & Viewpoint Finale (Frames 2760–3600, 28s)**: Removed the large backward zoom-out; instead stays right over Panch Pokhari Sacred Lakes (10s), climbs smoothly to the `4,245m` Viewpoint (7s), and performs a cubic ease-out eye-level pan (`tilt 88.2°, heading 22.0°`, `4,460m` ASL) directly across the white peaks of Dorje Lakpa & Loenpo Gang (11s).
 - **Status**: Verified.
+
+## Stage: Faster Bus Route & Full 360° Viewpoint Orbit + Zoom-Out Finale
+- **Date/Time**: 2026-11-30 19:18:45 +05:45
+- **Changes**:
+  - Updated `PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp` (160 keyframes, 3,600 frames @ 30fps):
+    - **Faster Bus Route (Frames 450–930, 16s)**: Tightened from 23s to 16s along Shiva Chowk Narayantar -> Sankhu -> Jaharsingh Pauwa -> Melamchi -> Tipeni -> Bhotang -> Chhimti.
+    - **Approach to 4,245m Viewpoint (Frames 2640–2880, 8s)**: Faster 8s glide over the 5 lakes onto the `4,245 m` Viewpoint.
+    - **Full 360° Viewpoint Orbit + Smooth Zoom-Out (Frames 2880–3600, 24s)**: Complete `1.0° -> 359.0°` orbit centered on the `4,245 m` Viewpoint (`28.0457°, 85.7184°`) sampled every 15 frames with cosine/cubic easing while smoothly zooming out from `320 m` to `1,450 m` above the ridge (`5,695 m` ASL, `64°` tilt) with zero `360°->0°` wrap.
+- **Status**: Verified.
