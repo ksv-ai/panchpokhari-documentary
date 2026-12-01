@@ -231,3 +231,12 @@
     - **92° Tilt During 360° Rotation**: Set `rotationY` (tilt) to `92.0°` throughout the 360° Viewpoint panorama.
   - Updated `single_continuous_2min_timeline.csv` and `PANCH_POKHARI_DOCUMENTARY_ASSETS.zip`.
 - **Status**: Verified.
+
+## Stage: Extended Left Pan & Slow 45-Second 360° Viewpoint Rotation (2:30)
+- **Date/Time**: 2026-12-01 07:45:40 +05:45
+- **Changes**:
+  - Updated `PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp` (`228` keyframes, `4,500` frames = `2:30 @ 30fps`):
+    - **Extended Left Pan (Frames 2,940–3,150, 7s)**: Sweeps further left past North (`28.0° -> 0.5° -> 335.0°` NW) using a 1-frame wrap to reveal Langtang Lirung (`7,227 m`) on the left.
+    - **Slow 45-Second 360° Rotation (Frames 3,150–4,500)**: Revolves slowly a full 360° (`335° -> 359.5° -> 0.5° -> 335°`) at `92.0°` tilt (`4,281 m -> 4,420 m`).
+  - Updated `single_continuous_2min_timeline.csv` and `PANCH_POKHARI_DOCUMENTARY_ASSETS.zip`.
+- **Status**: Verified.
