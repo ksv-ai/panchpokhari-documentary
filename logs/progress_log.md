@@ -217,3 +217,8 @@
   - **Head (`Frames 0–1,000`)**: Opening & bus route up to Chhimti from commit `7fbe6da` (`11` keyframes).
   - **Tail (`Frames 1,085–4,500`)**: Zoomed-out 419-point trekking flyover, Reference Viewpoint (`4,281 m, tilt 91.072°`), and slow 360° Viewpoint-level panorama from `b6d0e03` (`117` keyframes).
 - **Status**: Verified.
+
+## Stage: Restore ESP to Commit 9bf68a2
+- **Date/Time**: 2026-12-01 06:59:25 +05:45
+- **Changes**: Restored `PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp` (`4,500` frames = `2:30 @ 30fps`, `194` keyframes) and `single_continuous_2min_timeline.csv` from commit `9bf68a2` per user request. Updated `PANCH_POKHARI_DOCUMENTARY_ASSETS.zip`.
+- **Status**: Verified.
