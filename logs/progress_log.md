@@ -240,3 +240,11 @@
     - **Slow 45-Second 360° Rotation (Frames 3,150–4,500)**: Revolves slowly a full 360° (`335° -> 359.5° -> 0.5° -> 335°`) at `92.0°` tilt (`4,281 m -> 4,420 m`).
   - Updated `single_continuous_2min_timeline.csv` and `PANCH_POKHARI_DOCUMENTARY_ASSETS.zip`.
 - **Status**: Verified.
+
+## Stage: Silky-Smooth Viewpoint 360° Rotation (Tilt 90° -> 66° -> 90° for Full Trek Path)
+- **Date/Time**: 2026-12-01 07:54:15 +05:45
+- **Changes**:
+  - Removed all 1-frame wraps and 90+ intermediate Viewpoint keyframes in `PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp` (`125` keyframes total, `4,500` frames = `2:30 @ 30fps`).
+  - **Unbroken 360° Rotation (`Frames 3,150–4,500`)**: `rotationX` sweeps smoothly `1.0° -> 359.0°` with `auto` easing and zero intermediate keyframe bumps.
+  - **Tilt 90° -> 66° -> 90°**: Stays at `90.0°` facing the Himalayan peaks, smoothly dips to `66.0°` (`4,480 m` ASL) at Frame `3,825` (`~180°` South) so the full trekking path from Chhimti to the Viewpoint is clearly visible, then returns smoothly to `90.0°`.
+- **Status**: Verified.
