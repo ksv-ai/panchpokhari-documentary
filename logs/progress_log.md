@@ -222,3 +222,12 @@
 - **Date/Time**: 2026-12-01 06:59:25 +05:45
 - **Changes**: Restored `PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp` (`4,500` frames = `2:30 @ 30fps`, `194` keyframes) and `single_continuous_2min_timeline.csv` from commit `9bf68a2` per user request. Updated `PANCH_POKHARI_DOCUMENTARY_ASSETS.zip`.
 - **Status**: Verified.
+
+## Stage: Faster Kathmandu Hover & 92° Tilt During 360° Viewpoint Orbit
+- **Date/Time**: 2026-12-01 07:05:40 +05:45
+- **Changes**:
+  - Updated `PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp` (`4,500` frames = `2:30 @ 30fps`, `194` keyframes):
+    - **Faster Kathmandu Hover**: Tightened Shiva Chowk, Narayantar hover to `Frames 210–285` (2.5s).
+    - **92° Tilt During 360° Rotation**: Set `rotationY` (tilt) to `92.0°` throughout the 360° Viewpoint panorama.
+  - Updated `single_continuous_2min_timeline.csv` and `PANCH_POKHARI_DOCUMENTARY_ASSETS.zip`.
+- **Status**: Verified.
