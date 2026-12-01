@@ -210,3 +210,10 @@
   - **Ending 360° Rotation (Frames 3,360–4,500)**: Replaced 76 intermediate keyframes with a single unbroken auto-eased `rotationX` sweep (`Frame 3,360: 1.0° -> Frame 4,500: 359.0°`).
   - Updated `single_continuous_2min_timeline.csv` and `PANCH_POKHARI_DOCUMENTARY_ASSETS.zip`.
 - **Status**: Verified.
+
+## Stage: Final Spliced ESP (Old Opening/Bus Up to Chhimti + Current Trek/Viewpoint Finale)
+- **Date/Time**: 2026-12-01 06:24:00 +05:45
+- **Changes**: Spliced `PANCH_POKHARI_MASTER_4K_DOCUMENTARY.esp` (`128` keyframes, `4,500` frames = `2:30 @ 30fps`) combining:
+  - **Head (`Frames 0–1,000`)**: Opening & bus route up to Chhimti from commit `7fbe6da` (`11` keyframes).
+  - **Tail (`Frames 1,085–4,500`)**: Zoomed-out 419-point trekking flyover, Reference Viewpoint (`4,281 m, tilt 91.072°`), and slow 360° Viewpoint-level panorama from `b6d0e03` (`117` keyframes).
+- **Status**: Verified.
